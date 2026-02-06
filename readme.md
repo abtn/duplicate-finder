@@ -18,7 +18,7 @@ A simple, efficient command-line tool to find duplicate files in a directory usi
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/duplicate-finder.git
+   git clone https://github.com/abtn/duplicate-finder.git
    ```
 2. (Optional) Install tqdm:
    ```bash
